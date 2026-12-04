@@ -1,133 +1,114 @@
-# Big Data Analytics (BDA) Assignment
-
-## About the Project
-
-This repository contains practical assignments and experiments completed
-as part of the **Big Data Analytics (BDA)** course.
-
-The work focuses on understanding Big Data technologies and implementing
-data storage, processing, transformation, and analysis using different
-tools.
-
-## Technologies Used
-
--   **Apache Hadoop** -- Distributed storage and processing of large
-    datasets.
--   **HDFS** -- Hadoop Distributed File System.
--   **Apache Hive** -- Data querying and warehouse management using
-    HiveQL.
--   **Apache Pig** -- Data processing using Pig Latin.
--   **Apache Spark** -- Distributed data processing.
--   **PySpark** -- Python API for Apache Spark.
--   **Python** -- Programming and data analysis.
--   **Ubuntu / WSL2** -- Execution environment.
-
-## Repository Structure
-
-``` text
+Big Data Analytics (BDA) Assignment
+About
+This repository contains practical assignments completed for the Big
+Data Analytics (BDA) course. The work covers Big Data storage,
+processing, querying, data transformation, and analysis using Hadoop
+ecosystem tools, Apache Spark, and MongoDB.
+Technologies Used
+- Apache Hadoop / HDFS -- Distributed storage and file management.
+- Apache Hive -- Data warehousing and SQL-like querying.
+- Apache Pig -- Data processing using Pig Latin.
+- Apache Spark / PySpark -- Distributed data processing and
+  analytics.
+- MongoDB -- NoSQL database operations, performed using MongoDB
+  Compass.
+- Java -- Hadoop MapReduce programs.
+- Python -- Data processing and analysis.
+- Ubuntu / WSL2 -- Practical execution environment.
+Repository Structure
 BDA_Assignment/
 ├── Module1/
-│   └── Experiment folders
+│   ├── Experiment1/
+│   └── Experiment2/
 ├── Module2/
-│   └── Experiment folders
+│   ├── Experiment3/
+│   ├── Experiment4/
+│   └── Experiment5/
+├── Module3/
+│   └── MongoDB practical files (exported from MongoDB Compass)
+├── Chapter12/
 ├── Chapter13/
 ├── Chapter14/
 ├── Chapter15/
 ├── Chapter16/
+├── Chapter17/
 └── Chapter18/
-```
+The Module3 folder is a placeholder until the MongoDB Compass
+collections/documents are exported and added to this repository. The
+exact Module3 experiment names and files should be updated after
+export.
 
-*Update this structure to match the folders actually included in your
-repository.*
-
-## Practical Topics
-
--   HDFS file and directory management.
--   Big Data processing concepts using Hadoop.
--   Data transformation using Apache Pig.
--   Data warehousing and queries using Apache Hive.
--   Data analysis using Apache Spark and PySpark.
--   Movie review analysis.
--   Website page popularity analysis.
--   Intelligent search ranking using PageRank and TF-IDF.
-
-## Software Requirements
-
--   Ubuntu Linux or WSL2
--   Java JDK
--   Hadoop
--   Apache Hive
--   Apache Pig
--   Apache Spark
--   Python 3
-
-## Setup
-
-### 1. Clone the repository
-
-``` bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd BDA_Assignment
-```
-
-### 2. Configure Spark (if Spark is installed at `~/spark`)
-
-``` bash
+Practical Topics
+Hadoop and HDFS
+- Creating and managing HDFS directories.
+- Uploading, listing, viewing, and deleting files in HDFS.
+- Working with distributed data storage.
+Hadoop MapReduce
+- Processing datasets using Java Mapper and Reducer programs.
+- Hashtag counting.
+- Telecom call detail record processing with a custom partitioner.
+Apache Pig
+- Loading, filtering, transforming, and processing datasets using Pig
+  Latin.
+- Clickstream data processing.
+Apache Hive
+- Creating tables and querying structured datasets using HiveQL.
+- Data warehousing and data analysis.
+Apache Spark / PySpark
+- Movie review analysis.
+- Website page popularity analysis.
+- Fraud detection / streaming-related practical files.
+- Intelligent search ranking using PageRank and TF-IDF.
+MongoDB
+- NoSQL database practicals performed using MongoDB Compass.
+- Exported collection data and related scripts will be included in
+  Module3/ when available.
+Software Requirements
+- Ubuntu Linux or WSL2
+- Java JDK
+- Hadoop
+- Apache Hive
+- Apache Pig
+- Apache Spark
+- Python 3
+- MongoDB Compass
+Running Spark Programs
+If Spark is installed in ~/spark, configure the environment:
 export SPARK_HOME=$HOME/spark
 export PATH=$SPARK_HOME/bin:$SPARK_HOME/sbin:$PATH
-```
-
-### 3. Run a PySpark program
-
-``` bash
+Run a PySpark program from its folder:
 spark-submit --conf spark.log.level=WARN filename.py
-```
-
-Replace `filename.py` with the actual script name.
-
-## Common HDFS Commands
-
+Replace filename.py with the required script name.
+Common HDFS Commands
 List HDFS root directories:
-
-``` bash
 hdfs dfs -ls /
-```
-
 Create a directory:
-
-``` bash
 hdfs dfs -mkdir -p /input
-```
-
-Upload a local file to HDFS:
-
-``` bash
+Upload a local file:
 hdfs dfs -put filename.txt /input/
-```
-
-View an HDFS file:
-
-``` bash
+View a file:
 hdfs dfs -cat /input/filename.txt
-```
-
-## Learning Outcomes
-
--   Understand Big Data concepts and distributed computing.
--   Store and manage files using HDFS.
--   Process and transform datasets using Pig and Spark.
--   Query structured data using Hive.
--   Analyse datasets using Big Data tools.
--   Gain practical experience with Linux commands and distributed data
-    processing.
-
-## Author
-
-**Pavitra**
+MongoDB Compass Export
+To include MongoDB practical data in this repository:
+1. Open the required database and collection in MongoDB Compass.
+2. Select the collection.
+3. Choose Export Data.
+4. Select JSON or CSV, depending on the practical requirements.
+5. Save the exported file inside the corresponding
+   Module3/Experiment.../ folder.
+6. Add any scripts or query notes used in the practical to the same
+   experiment folder.
+Do not include database passwords, connection strings containing
+credentials, or other private information in the repository.
+Learning Outcomes
+- Understand Big Data concepts and distributed computing.
+- Store and manage data using HDFS.
+- Process data using Hadoop MapReduce and Apache Pig.
+- Query and manage structured data using Hive.
+- Analyse datasets using Apache Spark and PySpark.
+- Work with NoSQL databases using MongoDB Compass.
+- Gain practical experience with Linux and Big Data tools.
+Author
+Pavithra
 
 Big Data Analytics -- Practical Assignment
-
-------------------------------------------------------------------------
-
-*Created for academic learning and practical implementation of Big Data
-technologies.*
